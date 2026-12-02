@@ -327,6 +327,7 @@
 《曹操穿越10国-5》,https://98jpm3u8.vip/20261118/37deec673dc72e00/index.m3u8
 《曹操穿越10国-6》,https://98jpm3u8.vip/20261129/918634909b3dc603/index.m3u8
 《曹操穿越10国-7》,https://98jpm3u8.vip/20261129/04db4da91e22bb87/index.m3u8
+《曹操穿越10国-8》,https://98jpm3u8.vip/20261201/699393e94dfa7e5c/index.m3u8
 
 都市短剧,#genre#
 
@@ -577,6 +578,18 @@
 《不挨操就挨罚-9》,https://c10.hs100.top/20261109/619d208973dbd9e3/index.m3u8
 《不挨操就挨罚-10》,https://c10.hs100.top/20261109/dd66135fbb6af7f3/index.m3u8
 《一觉醒来，我家猫竟然叫我爸爸1-5》,https://98jpm3u8.vip/20261122/402412f1a60acf5a/index.m3u8
+《优质肉棒攻略系统-1》,https://98jpm3u8.vip/20261016/9b2d7f720a4675a7/index.m3u8
+《优质肉棒攻略系统-2》,https://98jpm3u8.vip/20261016/cffabcf09e64681d/index.m3u8
+《优质肉棒攻略系统-3》,https://98jpm3u8.vip/20261016/e4fa4662d3524f44/index.m3u8
+《优质肉棒攻略系统-4》,https://98jpm3u8.vip/20261016/0c94f899ebce44d2/index.m3u8
+ 《优质肉棒攻略系统-5》,https://98jpm3u8.vip/20261016/c1dca86cec9dfab2/index.m3u8
+《优质肉棒攻略系统-6》,https://98jpm3u8.vip/20261016/ad96b22e7efe71ba/index.m3u8
+《优质肉棒攻略系统-7》,https://98jpm3u8.vip/20261016/72f56f7f6cd80641/index.m3u8
+《优质肉棒攻略系统-8》,https://98jpm3u8.vip/20261016/186847e0f5f9e433/index.m3u8
+《优质肉棒攻略系统-9》,https://98jpm3u8.vip/20261016/def2b9ee27ff4a34/index.m3u8
+《优质肉棒攻略系统-10》,https://98jpm3u8.vip/20261126/a46321e1d53f1621/index.m3u8
+《优质肉棒攻略系统-11》,https://98jpm3u8.vip/20261201/3dfaed9ee17d7a1d/index.m3u8
+《优质肉棒攻略系统-12》,https://98jpm3u8.vip/20261201/3dfaed9ee17d7a1d/index.m3u8
 
 职场短剧,#genre#
 
@@ -975,6 +988,15 @@
 《我的刀枪炮女友-2》,https://98jpm3u8.vip/20261120/1aa0de77a17fb198/index.m3u8
 《我的刀枪炮女友-3》,https://98jpm3u8.vip/20261124/9226a7fe3363ffb3/index.m3u8
 《我的刀枪炮女友-4》,https://98jpm3u8.vip/20261130/5f02cc6471b9608f/index.m3u8
+《系统让我抓奸，定位竟在我家-1》,https://98jpm3u8.vip/20261201/08c2d7875f50d5d0/index.m3u8
+《系统让我抓奸，定位竟在我家-2》,https://98jpm3u8.vip/20261201/7bbe448de533392b/index.m3u8
+《系统让我抓奸，定位竟在我家-3》,https://98jpm3u8.vip/20261201/7489145e42718143/index.m3u8
+《系统让我抓奸，定位竟在我家-4》,https://98jpm3u8.vip/20261201/6f0981df2ec84ef3/index.m3u8
+《十三妹与阿润的故事-1》,https://98jpm3u8.vip/20261112/d91342a6c9afbb20/index.m3u8
+《十三妹与阿润的故事-2》,https://98jpm3u8.vip/20261112/45360a4451ab9375/index.m3u8
+《十三妹与阿润的故事-3》,https://98jpm3u8.vip/20261112/f9b95b2c2acdcdc7/index.m3u8
+《十三妹与阿润的故事-4》,https://98jpm3u8.vip/20261201/a6a6e0613f4fb23d/index.m3u8
+《十三妹与阿润的故事-5》,https://98jpm3u8.vip/20261201/07f70fec5ec8e7aa/index.m3u8
 
 校园短剧,#genre#
 
@@ -1124,6 +1146,10 @@
 《体育生的榨精生活-4》,https://98jpm3u8.vip/20261129/847e323bc9524813/index.m3u8
 《体育生的榨精生活-5》,https://98jpm3u8.vip/20261129/c090b1ef56d2a3ca/index.m3u8
 《体育生的榨精生活-6》,https://98jpm3u8.vip/20261129/b2a906814d0f318d/index.m3u8
+《蓝老师-1》,https://98jpm3u8.vip/20261201/a047368bb2413e81/index.m3u8
+《蓝老师-2》,https://98jpm3u8.vip/20261201/ac62ee672d049425/index.m3u8
+《蓝老师-3》,https://98jpm3u8.vip/20261201/79d068f32590ffde/index.m3u8
+《蓝老师-4》,https://98jpm3u8.vip/20261201/38e949db76ca90fe/index.m3u8
 
 荒岛短剧,#genre#
 
@@ -1860,6 +1886,8 @@
 《淫欲伴娘团-13》,https://98jpm3u8.vip/20261127/d2e683644a19b9fd/index.m3u8
 《淫欲伴娘团-14》,https://98jpm3u8.vip/20261127/84beacb97a60e0e5/index.m3u8
 《淫欲伴娘团-15》,https://98jpm3u8.vip/20261128/446a57fae35b543f/index.m3u8
+《帮助妻子去偷情1-6》,https://98jpm3u8.vip/20261021/fe34cf94f3e083d7/index.m3u8
+
 
 精神小妹,#genre#
 
