@@ -23,24 +23,7 @@
         "filterable": 0,
         "ext":"./lib/直播.json"
     },   
-        {
-      "key": "fwd_jinguoduanju",
-      "name": "🔞｜禁果AI短剧",
-      "type": 3,
-      "api": "./js/fwd_rex.js",
-      "ext": {
-        "url": "./js/JingGuo_TuT.js"
-      },
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      },
-      "logo": "https://fwd.uou.qzz.io/icon.png"
-    },
-        {
+     {
       "key": "fwd_huangju",
       "name": "🔞｜红果AI黄剧",
       "type": 3,
