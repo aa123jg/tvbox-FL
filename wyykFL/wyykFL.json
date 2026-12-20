@@ -57,23 +57,6 @@
       },
       "logo": "https://fwd.uou.qzz.io/icon.png"
     },
-       {
-      "key": "fwd_bianfu",
-      "name": "🔞｜蝙蝠视频",
-      "type": 3,
-      "api": "./js/fwd_rex.js",
-      "ext": {
-        "url": "./js/Bianfu_TuT.js"
-      },
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      },
-      "logo": "https://fwd.uou.qzz.io/icon.png"
-    },
     {
       "key": "XMVideo",
       "name": "🔞｜熊猫视频",
@@ -95,30 +78,6 @@
    "ext":{"请求头": "User-Agent$MOBILE_UA","链接":"href=\"&&\"[替换:voddetail>>v#.html]","编码": "UTF-8","直接播放":"1","搜索url":"https://day-egg-milk.sexav-102.com/s/?wd={wd}","主页url":"https://day-egg-milk.sexav-102.com/ssss","分类url":"https://day-egg-milk.sexav-102.com/t/{cateId}-{catePg}/","分类":"国产视频$163#国产传媒$227#日韩仓库$1#国产剧情$114#网曝事件$5#女优专区$89#番号区$225#必射精选$18","类型":"国产视频$163#国产精品$17#网曝黑料$232#主播大秀$236#国产自拍$48#抖阴视频$231#AV解说$233||综合传媒$227#麻豆合集$38#葫芦影业$109#天美传媒$111#果冻传媒$112#91制片厂$131#蜜桃传媒$113||日本有码$1#丝袜美腿$36#绝美少女$53#日本口爆$58#萝莉少女$234#强奸乱伦$6#日本巨乳$7#制服诱惑$9||精东影业$114#皇家华人$115#SWAG$116#兔子先生$120#大象传媒$125#糖心VLOG$128#星空传媒$130||日本无码$5#人妻熟女$10#日本调教$11#日本出轨$12#中文字幕$13#日本素人$16#巨乳无码$32#制服无码$35||波多野结衣$89#三上悠亚$87#葵司$90#桃乃木香奈$93#松本一香$103#篠田優$205#川上奈奈美$215||综合号$225#200GANA$142#259LUXU$146#300MIUM$143#300MAAN$149#MIAA$190#SSIS$191#STARS$186||空"
    }
    },
-   {
-       "key":"黑料资源",
-       "name":"🔞｜黑料资源",
-       "type":1,
-       "api":"https://www.heiliaozyapi.com/api.php/provide/vod/?ac=list",
-       "searchable":1,
-       "quickSearch":1
-    } ,
-    {
-      "key":"*老鸭2资源",
-      "name":"🔞｜老鸭资源",
-      "type":1,
-      "api":"https://lbapi9.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-       },    
-       {"key":"乐播资源",
-       "name":"🔞｜乐播资源",
-       "type":1,
-       "api":"https://lbapi9.com/api.php/provide/vod/",
-       "searchable":1,
-       "quickSearch":1
-       } ,
    	{
 	  "key": "hipy_js_36直播[密]",
 	  "name": "🔞 ｜36直播",
